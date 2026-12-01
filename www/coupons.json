@@ -736,16 +736,20 @@
     {
       "id": 5,
       "type": "coupon",
+      "isSeason": false,
       "country": "EG",
       "storeId": "2b",
       "storeName": "تو بي - 2B Egypt",
       "category": "إلكترونيات",
-      "discount": "خصم 10% إضافي",
+      "categories": [
+        "إلكترونيات"
+      ],
+      "discount": "خصم 10% بحد اقصى 100 جنيه",
       "title": "كود خصم 2B فعال على اللابتوب والإكسسوارات والملحقات",
       "code": "DD26",
-      "url": "https://2b.com.eg",
+      "url": "https://2b.com.eg/ar/computers/laptops.html",
       "verified": true,
-      "usedCount": 117
+      "usedCount": 101
     },
     {
       "id": 6,
