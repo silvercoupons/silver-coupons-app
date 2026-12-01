@@ -403,6 +403,24 @@
   ],
   "coupons": [
     {
+      "id": 1796159494921,
+      "type": "coupon",
+      "isSeason": false,
+      "country": "EG",
+      "storeId": "2b",
+      "storeName": "تو بي - 2B Egypt",
+      "category": "موبايلات وتابلت",
+      "categories": [
+        "موبايلات وتابلت"
+      ],
+      "discount": "خصم 10% بحد اقصى 100 جنيه",
+      "title": "اكتشف أحدث عروض الموبايلات من تو بي 2B في مصر! تسوق موبايلات سامسونج وآيفون وأوبو وشاومي وفيفو وريلمي، واستمتع بأسعار تنافسية وموديلات متنوعة مع ضمان معتمد.",
+      "code": "DD26",
+      "url": "https://2b.com.eg/ar/mobile-and-tablet/mobiles.html?srsltid=AY6E962CKaevLQoerNcg-ccI9QpZObGM5B6yDnvJ_2w4uSyEgOhr4HP2",
+      "verified": true,
+      "usedCount": 81
+    },
+    {
       "id": 1795623022475,
       "type": "coupon",
       "isSeason": false,
