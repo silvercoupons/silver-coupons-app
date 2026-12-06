@@ -801,20 +801,20 @@
       "storeId": "carrefour",
       "storeName": "كارفور - Carrefour",
       "title": "ارز مصرى الضحى - 1 كجم",
-      "price": "EGP 25 .50",
-      "oldPrice": "EGP 26.99",
-      "discount": "خصم 6%",
+      "price": "EGP 39 .99",
+      "oldPrice": "EGP 43.99",
+      "discount": "خصم 9%",
       "brandName": "",
       "brandLogo": "",
       "priceDate": "06  ديسمبر  ٢٠٢٦",
       "image": "https://cdn.mafrservices.com/sys-master-root/h65/h39/15127732453406/17997_main.jpg?im=Resize=(300,300)",
       "couponCode": "",
-      "url": "https://www.carrefouregypt.com/mafegy/ar/egyptian-rice/el-mazag-egyptian-rice-1kg/p/606746?offer=offer_carrefour_&sid=SLOTTED&sellerId=0000",
+      "url": "https://www.carrefouregypt.com/mafegy/ar/egyptian-rice/eldoha-rice-1k/p/17997?offer=offer_carrefour_&sid=SLOTTED&sellerId=0000",
       "productSku": "",
       "autoSyncUrl": "",
       "inStock": true,
       "isHidden": false,
-      "lastUpdated": "2026-12-06T19:39:33.958Z"
+      "lastUpdated": "2026-12-06T19:44:12.442Z"
     },
     {
       "id": 1795559550090,
@@ -826,9 +826,9 @@
       "storeId": "carrefour",
       "storeName": "كارفور - Carrefour",
       "title": "المزاج أرز أبيض مصري - 1 كجم",
-      "price": "24.99 EGP",
+      "price": "25.50 EGP",
       "oldPrice": "26.99 EGP",
-      "discount": "خصم 7%",
+      "discount": "خصم 6%",
       "brandName": "",
       "brandLogo": "",
       "priceDate": "25 نوفمبر ٢٠٢٦",
@@ -839,7 +839,7 @@
       "autoSyncUrl": "",
       "inStock": true,
       "isHidden": false,
-      "lastUpdated": "2026-11-24T22:42:48.106Z"
+      "lastUpdated": "2026-12-06T19:41:40.866Z"
     },
     {
       "id": 1795482693201,
