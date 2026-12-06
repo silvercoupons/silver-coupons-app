@@ -383,15 +383,13 @@
       "bannerEnabled": true,
       "bannerLayout": "default",
       "bannerDisplayMode": "inline",
-      "bannerPlacements": [
-        "store_top"
-      ],
+      "bannerPlacements": [],
       "bannerRepeatEvery": 4,
       "bannerTitle": "",
       "bannerTag": "",
       "bannerCta": "",
-      "bannerImg": "https://eg.jumia.is/cms/BF-2026/ADS/Adidas/5987/Adidas-SL-660X330AR.png",
-      "bannerUrl": "https://jforce.jumia.com.eg/s/RaYFuwp"
+      "bannerImg": "",
+      "bannerUrl": ""
     },
     {
       "id": "store_1794878539295",
