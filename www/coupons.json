@@ -845,12 +845,15 @@
       "id": 1795482693201,
       "country": "EG",
       "category": "موبايلات وتابلت",
+      "categories": [
+        "موبايلات وتابلت"
+      ],
       "storeId": "2b",
       "storeName": "تو بي - 2B Egypt",
       "title": "اوبو A6 - رامات 6 جيجا - 128 جيجا بايت - أزرق",
-      "price": "15,899 ج.م‏",
-      "oldPrice": "22,249 ج.م‏",
-      "discount": "29%",
+      "price": "14,199 ج.م‏",
+      "oldPrice": "19,749 ج.م‏",
+      "discount": "28%",
       "brandName": "",
       "brandLogo": "https://2b.com.eg/media/wysiwyg/Brandnew/new/oppo.svg?rand=12312",
       "priceDate": "٢٤ نوفمبر ٢٠٢٦",
@@ -861,7 +864,7 @@
       "autoSyncUrl": "",
       "inStock": true,
       "isHidden": false,
-      "lastUpdated": "2026-11-24T01:14:44.524Z"
+      "lastUpdated": "2026-12-06T19:49:22.310Z"
     },
     {
       "id": 1795478088121,
