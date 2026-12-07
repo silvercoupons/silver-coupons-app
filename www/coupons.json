@@ -331,8 +331,15 @@
       "logo": "https://2b.com.eg/media/logo/stores/1/logo.png",
       "url": "https://2b.com.eg/ar/",
       "bannerEnabled": true,
-      "bannerImg": "https://2b.com.eg/media/custom2b/strip/c/i/cib18_19nov_web_ar.webp",
-      "bannerUrl": "https://2b.com.eg/ar/cib-offer21"
+      "bannerLayout": "default",
+      "bannerDisplayMode": "inline",
+      "bannerPlacements": [],
+      "bannerRepeatEvery": 4,
+      "bannerTitle": "",
+      "bannerTag": "",
+      "bannerCta": "",
+      "bannerImg": "",
+      "bannerUrl": ""
     },
     {
       "id": "raya",
