@@ -331,15 +331,8 @@
       "logo": "https://2b.com.eg/media/logo/stores/1/logo.png",
       "url": "https://2b.com.eg/ar/",
       "bannerEnabled": true,
-      "bannerLayout": "default",
-      "bannerDisplayMode": "inline",
-      "bannerPlacements": [],
-      "bannerRepeatEvery": 4,
-      "bannerTitle": "",
-      "bannerTag": "",
-      "bannerCta": "",
-      "bannerImg": "",
-      "bannerUrl": ""
+      "bannerImg": "https://2b.com.eg/media/custom2b/strip/c/i/cib18_19nov_web_ar.webp",
+      "bannerUrl": "https://2b.com.eg/ar/cib-offer21"
     },
     {
       "id": "raya",
@@ -407,6 +400,24 @@
     }
   ],
   "coupons": [
+    {
+      "id": 1797014640393,
+      "type": "coupon",
+      "isSeason": false,
+      "country": "AE",
+      "storeId": "namshi",
+      "storeName": "نمشي - Namshi",
+      "category": "أزياء وموضة",
+      "categories": [
+        "أزياء وموضة"
+      ],
+      "discount": "حتي 80% ",
+      "title": "كود خصم نمشي الإمارات 2026: كوبون Namshi حتى 80% على منتجات مختارة",
+      "code": "NM111",
+      "url": "https://www.namshi.com/uae-ar/",
+      "verified": true,
+      "usedCount": 106
+    },
     {
       "id": 1796159494921,
       "type": "coupon",
@@ -819,9 +830,9 @@
       "url": "https://www.carrefouregypt.com/mafegy/ar/egyptian-rice/eldoha-rice-1k/p/17997?offer=offer_carrefour_&sid=SLOTTED&sellerId=0000",
       "productSku": "",
       "autoSyncUrl": "",
-      "inStock": false,
+      "inStock": true,
       "isHidden": false,
-      "lastUpdated": "2026-12-07T14:15:20.402Z"
+      "lastUpdated": "2026-12-06T19:44:12.442Z"
     },
     {
       "id": 1795559550090,
