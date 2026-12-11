@@ -266,7 +266,7 @@
   },
   "homeConfig": {
     "stores": true,
-    "electronics": true,
+    "electronics": false,
     "deals": true,
     "categories": true,
     "latest": true,
