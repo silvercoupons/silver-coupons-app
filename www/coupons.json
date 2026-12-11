@@ -401,6 +401,24 @@
   ],
   "coupons": [
     {
+      "id": 1797014908349,
+      "type": "coupon",
+      "isSeason": false,
+      "country": "SA",
+      "storeId": "namshi",
+      "storeName": "نمشي - Namshi",
+      "category": "أزياء وموضة",
+      "categories": [
+        "أزياء وموضة"
+      ],
+      "discount": "حتي 80%",
+      "title": "كود خصم نمشي السعودية 2026: كوبون Namshi حتى 70% على منتجات مختارة",
+      "code": "NM111",
+      "url": "https://www.namshi.com/uae-ar/",
+      "verified": true,
+      "usedCount": 74
+    },
+    {
       "id": 1797014640393,
       "type": "coupon",
       "isSeason": false,
