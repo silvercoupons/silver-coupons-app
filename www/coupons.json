@@ -277,6 +277,13 @@
         "title": "منتجات بأفضل سعر",
         "filterType": "deals_latest",
         "filterValue": ""
+      },
+      {
+        "id": 1797015221089,
+        "enabled": true,
+        "title": "عروض الأزياء والموضة",
+        "filterType": "deals_category",
+        "filterValue": "أزياء وموضة"
       }
     ]
   },
